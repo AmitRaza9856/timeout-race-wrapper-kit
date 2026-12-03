@@ -1,6 +1,6 @@
 {
   "name": "timeout-race-wrapper-kit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Adds a time limit to a promise that rejects with TimeoutError when exceeded.",
   "type": "module",
   "main": "src/index.js",
